@@ -1,0 +1,1016 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+min-height: 100vh;
+
+```
+font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+color: #6b2942;
+
+background:
+    radial-gradient(
+        circle at top left,
+        #fff7fa,
+        transparent 35%
+    ),
+    linear-gradient(
+        135deg,
+        #ffd6e7,
+        #fff0f5,
+        #ffd1dc
+    );
+
+overflow-x: hidden;
+```
+
+}
+
+/* =====================================
+CORAZONES
+===================================== */
+
+.hearts-container {
+position: fixed;
+
+```
+inset: 0;
+
+pointer-events: none;
+
+overflow: hidden;
+
+z-index: 1;
+```
+
+}
+
+.heart {
+position: absolute;
+
+```
+bottom: -50px;
+
+color: #ff5c8a;
+
+opacity: 0;
+
+animation: subirCorazon linear infinite;
+```
+
+}
+
+@keyframes subirCorazon {
+
+```
+0% {
+    transform:
+        translateY(0)
+        rotate(0deg)
+        scale(.7);
+
+    opacity: 0;
+}
+
+15% {
+    opacity: .8;
+}
+
+100% {
+    transform:
+        translateY(-110vh)
+        rotate(360deg)
+        scale(1.2);
+
+    opacity: 0;
+}
+```
+
+}
+
+/* =====================================
+PANTALLA INICIAL
+===================================== */
+
+.inicio {
+
+```
+min-height: 100vh;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+padding: 25px;
+
+position: relative;
+
+z-index: 2;
+```
+
+}
+
+.sobre {
+
+```
+width: 100%;
+
+max-width: 520px;
+
+padding: 55px 35px;
+
+text-align: center;
+
+background:
+    rgba(255, 255, 255, .88);
+
+border:
+    1px solid
+    rgba(255,255,255,.8);
+
+border-radius: 35px;
+
+box-shadow:
+    0 25px 70px
+    rgba(139, 42, 77, .22);
+
+backdrop-filter: blur(10px);
+
+animation:
+    aparecer 1.4s ease;
+```
+
+}
+
+.sobre-icon {
+
+```
+font-size: 70px;
+
+margin-bottom: 10px;
+
+animation:
+    latido 2s infinite;
+```
+
+}
+
+.sobre h1 {
+
+```
+color: #d6336c;
+
+font-size: clamp(36px, 8vw, 52px);
+
+margin-bottom: 18px;
+```
+
+}
+
+.sobre p {
+
+```
+font-size: 19px;
+
+line-height: 1.7;
+
+margin-bottom: 30px;
+```
+
+}
+
+/* =====================================
+BOTONES
+===================================== */
+
+.boton {
+
+```
+border: none;
+
+padding: 16px 32px;
+
+border-radius: 50px;
+
+background:
+    linear-gradient(
+        135deg,
+        #ff4f81,
+        #d6336c
+    );
+
+color: white;
+
+font-size: 17px;
+
+font-family: inherit;
+
+cursor: pointer;
+
+box-shadow:
+    0 10px 25px
+    rgba(214, 51, 108, .35);
+
+transition:
+    transform .3s,
+    box-shadow .3s;
+```
+
+}
+
+.boton:hover {
+
+```
+transform:
+    translateY(-3px)
+    scale(1.04);
+
+box-shadow:
+    0 15px 30px
+    rgba(214, 51, 108, .45);
+```
+
+}
+
+/* =====================================
+CARTA
+===================================== */
+
+#carta {
+
+```
+display: none;
+
+position: relative;
+
+z-index: 2;
+
+padding:
+    60px 20px 80px;
+```
+
+}
+
+.contenido {
+
+```
+width: 100%;
+
+max-width: 900px;
+
+margin: auto;
+```
+
+}
+
+/* =====================================
+TITULO
+===================================== */
+
+.titulo {
+
+```
+text-align: center;
+
+margin-bottom: 40px;
+```
+
+}
+
+.decoracion {
+
+```
+font-size: 35px;
+
+display: block;
+
+margin-bottom: 8px;
+```
+
+}
+
+.titulo h2 {
+
+```
+color: #d6336c;
+
+font-size:
+    clamp(32px, 7vw, 48px);
+
+margin-bottom: 10px;
+```
+
+}
+
+.titulo p {
+
+```
+font-size: 18px;
+
+color: #855065;
+```
+
+}
+
+/* =====================================
+CARTA INTERIOR
+===================================== */
+
+.carta {
+
+```
+background:
+    rgba(255,255,255,.94);
+
+padding:
+    45px;
+
+border-radius: 30px;
+
+box-shadow:
+    0 20px 60px
+    rgba(120,30,70,.14);
+
+line-height: 1.9;
+
+font-size: 18px;
+
+margin-bottom: 70px;
+
+position: relative;
+```
+
+}
+
+.carta::before {
+
+```
+content: "💕";
+
+position: absolute;
+
+top: 20px;
+
+right: 25px;
+
+font-size: 25px;
+
+opacity: .6;
+```
+
+}
+
+.carta p {
+
+```
+margin-bottom: 22px;
+```
+
+}
+
+.saludo {
+
+```
+font-size: 25px;
+
+color: #d6336c;
+
+font-weight: bold;
+```
+
+}
+
+.frase {
+
+```
+margin:
+    30px 0;
+
+padding:
+    22px;
+
+text-align: center;
+
+color: #d6336c;
+
+font-size: 24px;
+
+font-weight: bold;
+
+font-style: italic;
+
+border-top:
+    1px solid #ffd1df;
+
+border-bottom:
+    1px solid #ffd1df;
+```
+
+}
+
+.te-quiero {
+
+```
+text-align: center;
+
+color: #d6336c;
+
+font-size: 27px;
+
+font-weight: bold;
+
+margin-top: 35px;
+```
+
+}
+
+.firma {
+
+```
+text-align: center;
+
+font-size: 18px;
+```
+
+}
+
+/* =====================================
+RECUERDOS
+===================================== */
+
+.recuerdos {
+
+```
+margin-bottom: 70px;
+```
+
+}
+
+.seccion-titulo {
+
+```
+text-align: center;
+
+margin-bottom: 30px;
+```
+
+}
+
+.seccion-titulo span {
+
+```
+font-size: 35px;
+```
+
+}
+
+.seccion-titulo h2 {
+
+```
+color: #d6336c;
+
+font-size: 34px;
+
+margin: 5px 0;
+```
+
+}
+
+.seccion-titulo p {
+
+```
+color: #855065;
+
+font-size: 17px;
+```
+
+}
+
+.fotos {
+
+```
+display: grid;
+
+grid-template-columns:
+    repeat(3, 1fr);
+
+gap: 20px;
+```
+
+}
+
+.foto {
+
+```
+height: 330px;
+
+overflow: hidden;
+
+border-radius: 25px;
+
+background: #ffe5ee;
+
+box-shadow:
+    0 12px 30px
+    rgba(100,30,60,.2);
+
+transition:
+    transform .4s,
+    box-shadow .4s;
+```
+
+}
+
+.foto:hover {
+
+```
+transform:
+    translateY(-8px)
+    rotate(-1deg);
+
+box-shadow:
+    0 20px 40px
+    rgba(100,30,60,.25);
+```
+
+}
+
+.foto img {
+
+```
+width: 100%;
+
+height: 100%;
+
+object-fit: cover;
+
+display: block;
+
+transition:
+    transform .6s;
+```
+
+}
+
+.foto:hover img {
+
+```
+transform: scale(1.08);
+```
+
+}
+
+/* =====================================
+VISITA
+===================================== */
+
+.visita {
+
+```
+padding:
+    55px 35px;
+
+text-align: center;
+
+color: white;
+
+border-radius: 35px;
+
+background:
+    linear-gradient(
+        135deg,
+        #ff7198,
+        #d6336c
+    );
+
+box-shadow:
+    0 20px 50px
+    rgba(214,51,108,.3);
+
+margin-bottom: 70px;
+
+position: relative;
+
+overflow: hidden;
+```
+
+}
+
+.visita::before {
+
+```
+content: "";
+
+position: absolute;
+
+width: 250px;
+
+height: 250px;
+
+border-radius: 50%;
+
+background:
+    rgba(255,255,255,.08);
+
+top: -100px;
+
+left: -100px;
+```
+
+}
+
+.visita h2 {
+
+```
+font-size: 35px;
+
+margin-bottom: 8px;
+
+position: relative;
+```
+
+}
+
+.visita h3 {
+
+```
+font-size: 28px;
+
+margin-bottom: 25px;
+
+position: relative;
+```
+
+}
+
+.visita p {
+
+```
+font-size: 18px;
+
+line-height: 1.8;
+
+margin-bottom: 15px;
+
+position: relative;
+```
+
+}
+
+.visita strong {
+
+```
+display: block;
+
+font-size: 23px;
+
+margin: 20px 0;
+
+position: relative;
+```
+
+}
+
+.visita-corazon {
+
+```
+font-size: 50px;
+
+animation: latido 2s infinite;
+
+position: relative;
+```
+
+}
+
+.gran-corazon {
+
+```
+font-size: 55px;
+
+margin-top: 25px;
+
+position: relative;
+```
+
+}
+
+/* =====================================
+FINAL
+===================================== */
+
+.final {
+
+```
+text-align: center;
+
+padding-bottom: 30px;
+```
+
+}
+
+.final-linea {
+
+```
+width: 100px;
+
+height: 3px;
+
+margin:
+    0 auto 30px;
+
+border-radius: 10px;
+
+background:
+    linear-gradient(
+        90deg,
+        transparent,
+        #d6336c,
+        transparent
+    );
+```
+
+}
+
+.final h2 {
+
+```
+color: #d6336c;
+
+font-size: 32px;
+
+margin-bottom: 15px;
+```
+
+}
+
+.final p {
+
+```
+font-size: 18px;
+
+line-height: 1.7;
+```
+
+}
+
+.emojis {
+
+```
+font-size: 42px;
+
+margin:
+    25px 0;
+```
+
+}
+
+.nombre-final {
+
+```
+color: #d6336c;
+
+font-size: 30px !important;
+
+font-weight: bold;
+
+font-style: italic;
+```
+
+}
+
+/* =====================================
+MÚSICA
+===================================== */
+
+.musica {
+
+```
+position: fixed;
+
+right: 20px;
+
+bottom: 20px;
+
+z-index: 20;
+```
+
+}
+
+.musica button {
+
+```
+width: 58px;
+
+height: 58px;
+
+border: none;
+
+border-radius: 50%;
+
+background:
+    linear-gradient(
+        135deg,
+        #ff4f81,
+        #d6336c
+    );
+
+color: white;
+
+font-size: 23px;
+
+cursor: pointer;
+
+box-shadow:
+    0 8px 25px
+    rgba(0,0,0,.2);
+
+transition:
+    transform .3s;
+```
+
+}
+
+.musica button:hover {
+
+```
+transform: scale(1.1);
+```
+
+}
+
+.musica button.reproduciendo {
+
+```
+animation:
+    girarMusica 2s linear infinite;
+```
+
+}
+
+/* =====================================
+ANIMACIONES
+===================================== */
+
+@keyframes aparecer {
+
+```
+from {
+
+    opacity: 0;
+
+    transform:
+        translateY(40px);
+}
+
+to {
+
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}
+```
+
+}
+
+@keyframes latido {
+
+```
+0%,
+100% {
+
+    transform: scale(1);
+}
+
+50% {
+
+    transform: scale(1.12);
+}
+```
+
+}
+
+@keyframes girarMusica {
+
+```
+from {
+
+    transform: rotate(0deg);
+}
+
+to {
+
+    transform: rotate(360deg);
+}
+```
+
+}
+
+/* =====================================
+CELULAR
+===================================== */
+
+@media (max-width: 700px) {
+
+```
+.sobre {
+
+    padding:
+        45px 25px;
+}
+
+
+.sobre h1 {
+
+    font-size: 36px;
+}
+
+
+.sobre p {
+
+    font-size: 17px;
+}
+
+
+#carta {
+
+    padding:
+        40px 15px 60px;
+}
+
+
+.carta {
+
+    padding: 28px 22px;
+
+    font-size: 17px;
+}
+
+
+.carta::before {
+
+    display: none;
+}
+
+
+.frase {
+
+    font-size: 20px;
+
+    padding:
+        18px 10px;
+}
+
+
+.fotos {
+
+    grid-template-columns: 1fr;
+}
+
+
+.foto {
+
+    height: 350px;
+}
+
+
+.visita {
+
+    padding:
+        45px 25px;
+}
+
+
+.visita h2 {
+
+    font-size: 29px;
+}
+
+
+.visita h3 {
+
+    font-size: 24px;
+}
+
+
+.final h2 {
+
+    font-size: 27px;
+}
+```
+
+}
